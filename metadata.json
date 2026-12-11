@@ -1,0 +1,6 @@
+{
+  "name": "ZYQORA AI",
+  "description": "Next-generation artificial intelligence platform for streaming reasoning, specialized creative and coding tools, and document intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
